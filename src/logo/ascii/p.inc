@@ -26,6 +26,18 @@ static const FFlogo P[] = {
         },
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_PATIOS
+    // PatiOS
+    {
+        .names = { "PatiOS" },
+        .lines = FASTFETCH_DATATEXT_LOGO_PATIOS,
+        .colors = {
+            "38;5;208",
+            "38;5;208",
+            FF_COLOR_FG_BLACK,
+        },
+    },
+    #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_PARABOLA
     // Parabola
     {
